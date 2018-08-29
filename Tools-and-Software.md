@@ -17,3 +17,10 @@
 	IDE for Python development
 - HTML5, CSS3 and JavaScript:
 	Frontend development
+- [Bulma](https://bulma.io/)
+	Modern and minimal CSS Framework
+- [VibrantJS](https://jariz.github.io/vibrant.js/)
+	Colors palettes extractor
+- [Material Design Icons](https://materialdesignicons.com/)
+	Site-wide system iconography
+
