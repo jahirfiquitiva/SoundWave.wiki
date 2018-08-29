@@ -6,7 +6,8 @@ Each day, we answer three simple questions:
 
 Implementing this strategy depends on the project scope. If it’s a small-scale, one-month project, then we probably don’t need to talk every day. A couple sentences on Slack every day should be enough to update the client.
 
-## Sprint retrospective
+## Sprint retrospective
+
 Every week, we have a team meeting to answer three simple questions:
 * What did we like about the sprint?
 * What do we want to improve in our next sprint?
